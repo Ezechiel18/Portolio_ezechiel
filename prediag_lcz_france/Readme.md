@@ -25,8 +25,7 @@ Chaque commune est traitée séparément. Si l'une échoue, le script le signale
 Un dossier par commune est créé dans `sorties/`, par exemple `sorties/38185-Grenoble/` :
 
 Deux résultats en image le LCZ et la sensibilité à la chaleur.
-![carte lcz montpellier](sorties/34172-Montpellier
-/carte-lcz.png)
+![carte lcz montpellier](sorties/34172-Montpellier/carte-lcz.png)
 
 | Fichier | Contenu |
 | --- | --- |

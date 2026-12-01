@@ -1,22 +1,28 @@
 # Qualification du SIG sur les réseau d'eau pluviale et usées
 ## Documentation complète - V22 
 *La version finale c'est la V33 que ne je n'ai pas le droit de valoriser.*
-*La version V33 est un éxécutable .exe qui fait exactement la même chose que la version 22.*
+*La version V33 est un éxécutable .exe qui fait exactement la même chose que la version 22 qui est une version en script python.*
 *Plus besoin de compétence en code pour faire tourner l'outil*
 
 ---
 
 ## Objectif du projet
 
-Ce projet génère automatiquement un rapport de qualification des données SIG
+Ce projet génère automatiquement une qualification des données SIG
 à partir de deux couches hydrauliques (tronçons et nœuds). Il produit :
 
 - Un rapport **HTML** (mise en page fidèle, ouvrable dans Chrome)
 - Un rapport **PDF** (une page A4 paysage)
 - Un fichier **PowerPoint** éditable (pour ajustements manuels)
 - Les couches **GeoPackage enrichies** avec les champs de qualification
-La démarche à consister à échanger avec les chefs projets, les responsables de domaines, de pôles et les directeurs de département afin de construire les indicateurs de qualifications du SIG conformément à la règlementation dans le secteur. Il s'agit donc d'un outil sur mesure pour la qualification de données. 
+La démarche à consister à échanger avec les chefs projets, les responsables de domaines, de pôles et les directeurs de département afin de construire les indicateurs de qualifications du SIG conformément à la règlementation dans le secteur. Il s'agit donc d'un outil sur mesure pour la qualification de données.
+
 ---
+## Les versions de l'outil
+Cet outil est développé en deux versions comme je l'ai dit plus haut.
+Tous les deux versions produisent le même résultats. 
+Trouvez ci-dessous l'illustration montrant l'interface. La suite de ce document détail la version python de l'outil et présente les fichiers de sortie.  
+
 
 ## Structure du projet
 

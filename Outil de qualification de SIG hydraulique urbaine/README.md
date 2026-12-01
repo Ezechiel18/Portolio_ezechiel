@@ -1,6 +1,8 @@
 # Qualification du SIG sur les réseau d'eau pluviale et usées
 ## Documentation complète - V22 
-*La version finale c'est la V33 que ne je n'ai pas le droit de valoriser*
+*La version finale c'est la V33 que ne je n'ai pas le droit de valoriser.*
+*La version V33 est un éxécutable .exe qui fait exactement la même chose que la version 22.*
+*Plus besoin de compétence en code pour faire tourner l'outil*
 
 ---
 

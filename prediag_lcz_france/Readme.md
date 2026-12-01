@@ -24,7 +24,8 @@ Chaque commune est traitée séparément. Si l'une échoue, le script le signale
 
 Un dossier par commune est créé dans `sorties/`, par exemple `sorties/38185-Grenoble/` :
 
-Deux résultats en image le LCZ et la sensibilité à la chaleur.
+Deux résultats en image le LCZ et la sensibilité à la chaleur sont générés par chaque commune.
+Trouvez ci dessous l'exemple de Montpellier
 ![carte lcz montpellier](sorties/34172-Montpellier/carte-lcz.png)
 
 Trouvez la carte de sensibilité par [ici](https://github.com/Ezechiel18/Portolio_ezechiel/blob/main/prediag_lcz_france/sorties/34172-Montpellier/carte-sensibilite.png)

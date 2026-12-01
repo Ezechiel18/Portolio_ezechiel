@@ -27,8 +27,7 @@ Un dossier par commune est créé dans `sorties/`, par exemple `sorties/38185-Gr
 Deux résultats en image le LCZ et la sensibilité à la chaleur.
 ![carte lcz montpellier](sorties/34172-Montpellier/carte-lcz.png)
 
-Trouvez la carte de sensibilité par [ici] (sorties/34172-Montpellier
-/carte-sensibilite.png)
+Trouvez la carte de sensibilité par [ici](https://github.com/Ezechiel18/Portolio_ezechiel/blob/main/prediag_lcz_france/sorties/34172-Montpellier/carte-sensibilite.png)
 | Fichier | Contenu |
 | --- | --- |
 | `mailles-lcz.gpkg` | Grille avec la classe LCZ, les indicateurs et les contrôles qualité, à ouvrir dans QGIS |
@@ -100,7 +99,7 @@ Si l'OCS GE contient un code absent de la table de reclassement, le calcul de la
 
 ## Auteur
 
-Ezéchiel Ametovena, géomaticien.
+Ezéchiel Ametovena, géomaticien|[LinkedIn](https://www.linkedin.com/in/ez%C3%A9chiel-ametovena-5a48a1196/).
 
 ## Licence
 
